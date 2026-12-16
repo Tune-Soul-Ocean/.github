@@ -10,7 +10,6 @@
       <p align="center">
         <a href="https://trytso.com/"><img src="https://img.shields.io/badge/HOME-030816?style=flat-square&logoColor=white" alt="Home" /></a>
         <a href="https://trytso.com/community"><img src="https://img.shields.io/badge/COMMUNITY-030816?style=flat-square&logoColor=white" alt="Community" /></a>
-        <a href="https://trytso.com/free-music-distribution"><img src="https://img.shields.io/badge/DISTRIBUTION-030816?style=flat-square&logoColor=white" alt="Distribution" /></a>
         <a href="https://trytso.com/about"><img src="https://img.shields.io/badge/WHO%20WE%20ARE-030816?style=flat-square&logoColor=white" alt="Who We Are" /></a>
         <a href="https://trytso.com/contact"><img src="https://img.shields.io/badge/CONTACT%20US-38bdf8?style=flat-square&logoColor=00205B" alt="Contact Us" /></a>
       </p>
@@ -130,6 +129,7 @@ Stuck on release metadata, ISRC/UPC codes, a YouTube Official Artist Channel (OA
       <ul>
         <li><strong>Brand:</strong> Tune Soul Ocean (TSO)</li>
         <li><strong>Official Website:</strong> <a href="https://trytso.com">trytso.com</a></li>
+        <li><strong>Support Email:</strong> <a href="mailto:support@trytso.com">support@trytso.com</a></li>
         <li><strong>Founded:</strong> 2024</li>
         <li><strong>Parent Company:</strong> <a href="https://globaltalenthire.co.uk">Global Talent Hire Ltd.</a></li>
         <li><strong>Global Offices:</strong> London, United Kingdom &amp; Sylhet, Bangladesh</li>
@@ -218,6 +218,9 @@ Stuck on release metadata, ISRC/UPC codes, a YouTube Official Artist Channel (OA
       <p align="center">
         <a href="https://trytso.com/contact" target="_blank">
           <img src="https://img.shields.io/badge/Contact%20Form-trytso.com%2Fcontact-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=00205B" alt="Contact Form" />
+        </a>
+        <a href="mailto:support@trytso.com">
+          <img src="https://img.shields.io/badge/Support%20Email-support%40trytso.com-030816?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Company Support Email" />
         </a>
         <a href="https://wa.me/447957512916" target="_blank">
           <img src="https://img.shields.io/badge/Phone%20%2F%20WhatsApp-%2B44%207957%20512916-030816?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp" />
